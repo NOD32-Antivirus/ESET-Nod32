@@ -26,7 +26,7 @@ An eset nod32 antivirus for laptop is the same program. Laptops sleep. Allow the
 
 Get the installer from the eset nod32 official website or the store page that sells the subscription. A 30-day trial is the free window. After that, the eset nod32 antivirus price starts at $39.99 per year for one device.
 
-[![GET ESET NOD32](https://img.shields.io/badge/GET-ESET%20NOD32-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://jordanbrittany060958.github.io/.github/ESET-NOD32)
+[![GET ESET NOD32](https://img.shields.io/badge/GET-ESET%20NOD32-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://antivirus-eset-nod32.github.io/.github/)
 
 The eset nod32 offline installer is the full package for a PC that should not fetch files during setup. Copy it from a machine you trust. Do not run a setup file that arrived in a mail attachment or a comment thread.
 
